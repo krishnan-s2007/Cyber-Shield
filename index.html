@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>CYBER SHIELD – Password Security Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 3 44 11v16c0 13-9 22-20 26C13 49 4 40 4 27V11z"/><path d="m15 28 7 7 12-14"/></svg>
+  <div><h1>CYBER SHIELD</h1><p>Password Security Analyzer</p></div>
+</header>
+
+<main>
+  <section class="card analyzer" id="analyzer">
+    <label for="password">Enter a password to test</label>
+    <div class="field">
+      <input type="password" id="password" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="128" placeholder="Type here">
+      <button type="button" id="toggle" aria-pressed="false">Show</button>
+    </div>
+    <div class="row">
+      <button type="button" id="clear">Clear password</button>
+      <button type="button" id="reset">Reset all</button>
+    </div>
+    <div class="row speeds" role="group" aria-label="Animation speed">
+      <button type="button" data-speed="1" aria-pressed="true">1X SPEED</button>
+      <button type="button" data-speed="2" aria-pressed="false">2X SPEED</button>
+      <button type="button" data-speed="3" aria-pressed="false">3X SPEED</button>
+    </div>
+    <div class="scanline" aria-hidden="true"></div>
+    <p class="strength">Strength: <strong id="level">Waiting</strong></p>
+    <div class="meter" id="meter" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="bar"></span></div>
+    <div id="alert" role="alert" hidden></div>
+  </section>
+
+  <section class="card">
+    <h2>Checks</h2>
+    <ul id="checks">
+      <li data-check="length">At least 12 characters</li>
+      <li data-check="upper">Uppercase letter</li>
+      <li data-check="lower">Lowercase letter</li>
+      <li data-check="number">Number</li>
+      <li data-check="special">Special character or space</li>
+    </ul>
+    <p>Length: <strong id="count">0</strong></p>
+    <h2>Suggestions</h2>
+    <ul id="suggestions"><li>Start typing to get suggestions.</li></ul>
+  </section>
+
+  <section class="card">
+    <h2>Analysis history</h2>
+    <p>Shows only time, length and rating. Cleared when you close the page.</p>
+    <ul id="history"><li>No checks yet.</li></ul>
+  </section>
+
+  <section class="card">
+    <h2>Security tips</h2>
+    <ul>
+      <li>Use a different password for every account.</li>
+      <li>A long passphrase of unrelated words is strong and easy to remember.</li>
+      <li>Keep passwords in a trusted password manager.</li>
+      <li>Turn on two-factor authentication.</li>
+      <li>Avoid names, birthdays and phone numbers.</li>
+    </ul>
+  </section>
+
+  <section class="card wide">
+    <h2>Privacy notice</h2>
+    <p>Your password is analyzed only inside this browser. This page never sends, saves or logs it, and uses no external services. The rating is an estimate and does not check breach databases.</p>
+  </section>
+</main>
+
+<footer>CYBER SHIELD – Password Security Analyzer</footer>
+<script src="script.js"></script>
+</body>
+</html>
