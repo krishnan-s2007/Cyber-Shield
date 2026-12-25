@@ -1,25 +1,92 @@
-# CYBER SHIELD – Password Security Analyzer
 
-A password strength checker built with HTML5, CSS3 and JavaScript. No login, APIs or build step.
+CYBER SHIELD
 
-## Features
-- Real-time rating (Weak, Medium, Strong, Very Strong) with progress bar, alerts and suggestions
-- 1X / 2X / 3X scan animation speed (the result is the same at every speed)
-- Show/Hide, Clear and Reset buttons
-- History showing only time, length and rating
-- Responsive layout
+Advanced Password Security Analyzer
 
-## Run
-Unzip and open `index.html` in a browser.
+CYBER SHIELD is a web-based cybersecurity application developed to analyze password strength and improve password security awareness through real-time analysis.
 
-## Upload to GitHub
-1. Create a new repository.
-2. Choose **Add file → Upload files**.
-3. Drag in the four files (not the ZIP) and commit.
-4. Optional live site: **Settings → Pages → Deploy from a branch → main / (root)**.
+Project Overview
 
-## Privacy
-Passwords are analyzed in the browser only. They are never sent, stored or logged.
+CYBER SHIELD helps users understand how secure their passwords are by evaluating different password characteristics and displaying instant security feedback.
 
-## Limitation
-The rating is a heuristic estimate. It does not check breached-password databases.
+Core Features
+
+1. Password Strength Analysis
+   
+   - Real-time password evaluation.
+   - Weak, Medium, Strong and Very Strong classification.
+   - Password strength percentage.
+
+2. Security Alert System
+   
+   - Warning messages for weak passwords.
+   - Success messages for strong passwords.
+   - Suggestions to improve password strength.
+
+3. Analysis Speed Control
+   
+   - 1X Normal Speed.
+   - 2X Fast Speed.
+   - 3X Maximum Speed.
+   - Adjustable analysis animation.
+
+4. User Interface
+   
+   - Dark cybersecurity interface.
+   - Green neon visual theme.
+   - White password input text.
+   - Interactive dashboard.
+   - Responsive mobile and desktop layout.
+
+5. Privacy Protection
+   
+   - Local browser-based password analysis.
+   - No password storage.
+   - No password transmission to external servers.
+
+Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+
+Project Structure
+
+CYBER-SHIELD/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+Installation and Execution
+
+1. Clone or download the repository.
+2. Extract the project files.
+3. Open the project folder.
+4. Run index.html using a web browser.
+
+Deployment
+
+The application can be deployed using GitHub Pages or Vercel.
+
+Project Objective
+
+To develop an interactive cybersecurity tool that helps users evaluate password strength, understand password security principles and improve their awareness of secure password practices.
+
+Developer Information
+
+Developer: Navaneethakrishnan
+
+Department: Information Technology
+
+College: Mahendra College of Engineering, Salem
+
+Project Category: Cyber Security
+
+Project Type: Web Application
+
+---
+
+CYBER SHIELD
+
+Password Security Starts With Awareness.
